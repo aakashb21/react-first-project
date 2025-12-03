@@ -1,0 +1,58 @@
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 10px;
+    text-align: center;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+nav {
+    margin: 25px 0;
+}
+
+nav a {
+    color: white;
+    margin: 0px 15px 15px 15px; 
+    text-decoration: none;
+}
+
+/* Burger Menu Button */
+.burger-menu {
+    display: none; /* Hidden by default */
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    background-color: #333;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    nav {
+        display: none; /* Hide nav links by default */
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 5px;
+        background-color: #333;
+        padding: 10px 20px 15px 0px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        text-align: left;
+    }
+
+    nav.a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px; /* Adjust margin for mobile */
+    }
+
+    nav.show {
+        display: flex; /* Show nav links when toggled */
+    }
+
+    .burger-menu {
+        display: block; /* Show burger menu on mobile */
+    }
+}
